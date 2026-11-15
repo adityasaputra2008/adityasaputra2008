@@ -1,146 +1,137 @@
-<!-- ===================================================== -->
-<!--                    DITZDEV PROFILE                    -->
-<!-- ===================================================== -->
+ <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050816,45:101D38,100:075985&text=DITZDEV&fontSize=82&fontColor=BAE6FD&fontAlignY=45&stroke=38BDF8&strokeWidth=1&animation=fadeIn" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=WEB+DEVELOPER+%26+UI+DESIGNER;BUILDING+DIGITAL+EXPERIENCES;TURNING+IDEAS+INTO+REALITY;ALWAYS+LEARNING.+ALWAYS+BUILDING." alt="DitzDev typing animation" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/BASED_IN-INDONESIA-0B1628?style=flat-square&labelColor=0B1628&color=164E63" />
+<img src="https://img.shields.io/badge/FOCUS-WEB_DEVELOPMENT-0B1628?style=flat-square&labelColor=0B1628&color=164E63" />
+<img src="https://img.shields.io/badge/MINDSET-CONTINUOUS_GROWTH-0B1628?style=flat-square&labelColor=0B1628&color=164E63" />
+
+</div>
+
+<br/>
+
+## 01 / INTRODUCTION
+
+**Hello, I'm Aditya Saputra — DitzDev.**
+
+An aspiring Web Developer and UI Designer from Indonesia, passionate about technology, creative problem-solving, and building meaningful digital experiences.
+
+I enjoy turning ideas into functional websites, exploring modern development tools, and continuously improving my skills through real-world projects.
+
+> Building isn't just about writing code. It's about creating something meaningful.
+
+---
+
+## 02 / TECHNOLOGY STACK
+
+**FRONTEND DEVELOPMENT**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" />
+</p>
+
+**BACKEND & DATABASE**
+
+<p>
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark" />
+</p>
+
+**DEVELOPMENT TOOLS**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+</p>
+
+---
+
+## 03 / CURRENT FOCUS
+
+| Area | Direction |
+|:---|:---|
+| Web Development | Building responsive websites |
+| Backend Development | Learning PHP & Laravel |
+| Database | MySQL & database management |
+| UI Design | Modern interfaces & usability |
+| Problem Solving | Building practical solutions |
+
+---
+
+## 04 / SELECTED PROJECTS
+
+**01 — DitzDev Portfolio**
+
+Personal portfolio showcasing my development journey, skills, and projects.
+
+**02 — SPTRDITZ**
+
+A fashion brand and digital platform concept focused on contemporary youth fashion.
+
+**03 — Nexora**
+
+A web-based task management system concept designed to organize assignments, members, and workflows.
+
+<sub>Projects are being developed and improved progressively.</sub>
+
+---
+
+## 05 / GITHUB ANALYTICS
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:0F172A,100:0369A1&height=220&section=header&text=DITZDEV&fontSize=75&fontColor=FFFFFF&fontAlignY=45&stroke=38BDF8&strokeWidth=1&animation=fadeIn" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api?username=adityasaputra2008&show_icons=true&hide_border=true&bg_color=080D19&title_color=7DD3FC&icon_color=38BDF8&text_color=94A3B8&rank_icon=github" width="100%" />
 
-<h3>WEB DEVELOPER & UI DESIGNER</h3>
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Building+Digital+Experiences;Turning+Ideas+Into+Reality;Learning+%7C+Building+%7C+Improving" alt="Typing SVG" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityasaputra2008&layout=compact&hide_border=true&bg_color=080D19&title_color=7DD3FC&text_color=94A3B8" width="100%" />
 
-<p>
-  <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-0EA5E9?style=for-the-badge&labelColor=020617" />
-  <img src="https://img.shields.io/badge/FOCUS-WEB%20DEVELOPMENT-38BDF8?style=for-the-badge&labelColor=020617" />
-</p>
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=adityasaputra2008&hide_border=true&background=080D19&ring=38BDF8&fire=38BDF8&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=64748B&currStreakNum=BAE6FD&sideNums=BAE6FD" width="100%" />
 
 </div>
 
 ---
 
-## `01` — About Me
-
-```yaml
-name: Aditya Saputra
-alias: DitzDev
-role: Web Developer & UI Designer
-education: Software Engineering (PPLG)
-location: Indonesia
-interests:
-  - Web Development
-  - UI Design
-  - Creative Technology
-  - Digital Experiences
-motto: "Learn. Build. Create. Evolve."
-```
-
-Hello! I'm **Aditya Saputra**, also known as **DitzDev**.
-
-I'm an aspiring Web Developer and UI Designer who enjoys exploring technology, building websites, and transforming ideas into digital experiences.
-
-Currently, I'm focusing on improving my development skills, exploring modern technologies, and creating projects that help me grow.
-
-I believe every project is an opportunity to learn something new.
-
----
-
-## `02` — Tech Stack
-
-**Languages & Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
-
-**Backend & Database**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql" />
-</p>
-
-**Tools & Environment**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,bootstrap" />
-</p>
-
----
-
-## `03` — Current Focus
-
-- Building responsive and modern websites.
-- Improving PHP and Laravel development skills.
-- Learning database design and management with MySQL.
-- Exploring UI/UX design and user experience.
-- Developing real-world projects and improving problem-solving skills.
-
----
-
-## `04` — Featured Projects
-
-| Project | Description | Status |
-|---|---|---|
-| DitzDev Portfolio | Personal portfolio website | In Development |
-| SPTRDITZ | Fashion brand and digital platform | In Development |
-| Nexora | Web-based task management system concept | In Development |
-
-*More projects and updates will be added here as development progresses.*
-
----
-
-## `05` — GitHub Statistics
+## 06 / CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=adityasaputra2008&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityasaputra2008&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" />
-
-<img src="https://streak-stats.demolab.com?user=adityasaputra2008&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adityasaputra2008&bg_color=080D19&color=94A3B8&line=38BDF8&point=7DD3FC&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY" width="100%" />
 
 </div>
 
 ---
 
-## `06` — Contribution Activity
+## 07 / CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adityasaputra2008&bg_color=020617&color=CBD5E1&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://raw.githubusercontent.com/adityasaputra2008/adityasaputra2008/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
 
 </div>
 
 ---
 
-## `07` — Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/adityasaputra2008/adityasaputra2008/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
-
-</div>
-
----
-
-## `08` — Connect With Me
+## 08 / CONNECT
 
 <div align="center">
 
 <a href="https://github.com/adityasaputra2008">
-  <img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-ADITYASAPUTRA2008-0B1628?style=for-the-badge&logo=github&logoColor=7DD3FC" />
 </a>
 
-</div>
+<br/><br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0B1628,50:0EA5E9,100:0B1628" width="100%" />
 
-<div align="center">
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:0369A1&height=2&section=footer" width="100%" />
+**LEARN WITH PURPOSE. BUILD WITH PRECISION.**
 
-**"Great things are built one line of code at a time."**
-
-<sub>© 2026 DitzDev — Designed & Built by Aditya Saputra</sub>
+<sub>Designed & developed by Aditya Saputra · DitzDev © 2026</sub>
 
 </div>
