@@ -1,199 +1,290 @@
 
-<div align="center">
-
-<img src="./ditzdev-banner-final.gif" width="100%" alt="DitzDev Animated Profile Banner" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/01-DEVELOPMENT-0B1220?style=for-the-badge&logo=codeigniter&logoColor=38BDF8" />
-<img src="https://img.shields.io/badge/02-CREATIVE_DESIGN-0B1220?style=for-the-badge&logo=figma&logoColor=818CF8" />
-<img src="https://img.shields.io/badge/03-CONTINUOUS_GROWTH-0B1220?style=for-the-badge&logo=rocket&logoColor=22D3EE" />
-
-</div>
-
-<br/>
+<!-- ======================================================
+     DITZDEV // GITHUB PROFILE 2.0
+     DESIGN SYSTEM: DARK FUTURISTIC / CYAN / BLUE
+====================================================== -->
 
 <div align="center">
 
-### `SYSTEM PROFILE // ADITYA SAPUTRA`
+<!-- HERO ANIMATED BANNER -->
+<img src="./ditzdev-banner-final.gif"
+     width="100%"
+     alt="DitzDev Cinematic Animated Banner"/>
 
-**Turning concepts into functional digital experiences.**
+<br/>
 
-`WEB DEVELOPER` • `UI DESIGNER` • `CREATIVE BUILDER`
+<img src="https://img.shields.io/badge/DEVELOPER-ADITYA_SAPUTRA-080D19?style=for-the-badge&labelColor=080D19&color=0E7490"/>
+<img src="https://img.shields.io/badge/BRAND-DITZDEV-080D19?style=for-the-badge&labelColor=080D19&color=1D4ED8"/>
+<img src="https://img.shields.io/badge/LOCATION-INDONESIA-080D19?style=for-the-badge&labelColor=080D19&color=0E7490"/>
+
+<br/><br/>
+
+### `BUILDING THE DIGITAL FUTURE`
+
+*Learn with purpose. Build with precision.*
 
 </div>
 
 ---
 
-### <img src="https://img.shields.io/badge/01-ABOUT_ME-0B1220?style=for-the-badge&logo=aboutdotme&logoColor=38BDF8" />
+<!-- 01 / ABOUT ME -->
 
-Hello! I'm **Aditya Saputra**, known as **DitzDev**, an aspiring Web Developer and UI Designer from Indonesia.
+<div align="center">
 
-I'm a Software Engineering (PPLG) student who enjoys exploring technology, designing interfaces, and developing web applications.
+<img src="https://img.shields.io/badge/01-ABOUT_ME-080D19?style=for-the-badge&logo=aboutdotme&logoColor=38BDF8"/>
 
-My goal is to keep learning, build meaningful projects, and grow into a professional developer.
+</div>
+
+Hello! I'm **Aditya Saputra**, also known as **DitzDev**.
+
+I'm a Software Engineering student from Indonesia with an interest in Web Development, UI/UX Design, and modern digital technology.
+
+I enjoy exploring new technologies, creating interfaces, and developing projects that turn ideas into functional digital experiences.
 
 ```yaml
-IDENTITY:
-  Name: Aditya Saputra
-  Alias: DitzDev
-  Role: Web Developer & UI Designer
-  Education: Software Engineering (PPLG)
-  Location: Indonesia
+developer:
+  name: Aditya Saputra
+  alias: DitzDev
+  country: Indonesia
+  role:
+    - Aspiring Web Developer
+    - UI/UX Enthusiast
 
-INTERESTS:
+interests:
   - Web Development
-  - Backend Engineering
+  - Backend Development
   - UI/UX Design
   - Creative Technology
 
-PHILOSOPHY:
-  "Learn with purpose. Build with precision."
+mindset:
+  - Continuous Learning
+  - Problem Solving
+  - Building Real Projects
 ```
 
 ---
 
-### <img src="https://img.shields.io/badge/02-TECHNOLOGY_STACK-0B1220?style=for-the-badge&logo=stackblitz&logoColor=38BDF8" />
+<!-- 02 / TECHNOLOGY STACK -->
 
-**[ FRONTEND DEVELOPMENT ]**
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" />
-</p>
+<img src="https://img.shields.io/badge/02-TECHNOLOGY_STACK-080D19?style=for-the-badge&logo=stackblitz&logoColor=38BDF8"/>
 
-**[ BACKEND & DATABASE ]**
+<br/><br/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark" />
-</p>
+**FRONTEND DEVELOPMENT**
 
-**[ DEVELOPMENT ENVIRONMENT ]**
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap&theme=dark"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
-</p>
+<br/><br/>
+
+**BACKEND & DATABASE**
+
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark"/>
+
+<br/><br/>
+
+**TOOLS & ENVIRONMENT**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark"/>
+
+</div>
 
 ---
 
-### <img src="https://img.shields.io/badge/03-CURRENT_FOCUS-0B1220?style=for-the-badge&logo=target&logoColor=38BDF8" />
+<!-- 03 / DEVELOPMENT FOCUS -->
 
-| FIELD | DEVELOPMENT DIRECTION |
+<div align="center">
+
+<img src="https://img.shields.io/badge/03-DEVELOPMENT_FOCUS-080D19?style=for-the-badge&logo=target&logoColor=38BDF8"/>
+
+</div>
+
+| AREA | FOCUS |
 |:---|:---|
-| Frontend | Responsive & modern interfaces |
+| Frontend | Responsive Web Interfaces |
 | Backend | PHP & Laravel |
-| Database | MySQL & data management |
-| UI/UX | Interface design & usability |
-| Engineering | Problem solving & clean code |
+| Database | MySQL & Data Management |
+| UI/UX | Modern Interface Design |
+| Engineering | Clean Code & Problem Solving |
 
 ---
 
-### <img src="https://img.shields.io/badge/04-FEATURED_PROJECTS-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" />
+<!-- 04 / FEATURED PROJECTS -->
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/04-FEATURED_PROJECTS-080D19?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+
+</div>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**01 / DITZDEV PORTFOLIO**
+### 01. DitzDev Portfolio
 
-Personal portfolio showcasing my skills, development journey, and projects.
+Personal developer portfolio showcasing my identity, skills, services, and development projects.
 
-`PHP` `HTML` `CSS` `JavaScript`
+**Tech Stack**
+
+`Laravel` `PHP` `Tailwind CSS` `Alpine.js`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**02 / SPTRDITZ**
+### 02. SPTRDITZ Collection
 
-A fashion brand and digital platform built around contemporary youth fashion.
+A personal fashion brand project focused on brand identity, fashion presentation, and digital experiences.
 
-`Branding` `Web Development` `Creative`
+**Focus**
+
+`Branding` `Fashion` `Web Development`
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**03 / NEXORA**
+### 03. SPTRDITZ FITS
 
-A web-based task management system concept for organizing assignments and workflows.
+Fashion affiliate content concept featuring curated outfit combinations and product presentations.
 
-`PHP` `MySQL` `Web Application`
+**Focus**
+
+`Fashion Curation` `Content Design` `Affiliate`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**04 / MORE PROJECTS**
+### 04. Future Experiments
 
-Continuously exploring, experimenting, and building new digital experiences.
+Continuously exploring new ideas, technologies, and opportunities to build useful digital products.
 
-`Learning` `Building` `Improving`
+**Focus**
+
+`Innovation` `Learning` `Experimentation`
 
 </td>
 </tr>
 </table>
 
-<sub>Project descriptions reflect current development plans and progress.</sub>
-
 ---
 
-### <img src="https://img.shields.io/badge/05-GITHUB_ANALYTICS-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" />
+<!-- 05 / GITHUB ANALYTICS -->
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=adityasaputra2008&show_icons=true&hide_border=true&bg_color=080D19&title_color=38BDF8&icon_color=22D3EE&text_color=C7D2FE&rank_icon=github" width="100%" />
+<img src="https://img.shields.io/badge/05-GITHUB_ANALYTICS-080D19?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityasaputra2008&layout=compact&hide_border=true&bg_color=080D19&title_color=38BDF8&text_color=C7D2FE" width="100%" />
+<img width="100%"
+src="https://github-readme-stats.vercel.app/api?username=adityasaputra2008&show_icons=true&hide_border=true&bg_color=080D19&title_color=38BDF8&icon_color=22D3EE&text_color=C7D2FE&rank_icon=github"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=adityasaputra2008&hide_border=true&background=080D19&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=E0F2FE&sideNums=E0F2FE" width="100%" />
+<img width="100%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityasaputra2008&layout=compact&hide_border=true&bg_color=080D19&title_color=38BDF8&text_color=C7D2FE"/>
 
 </div>
 
 ---
 
-### <img src="https://img.shields.io/badge/06-CONTRIBUTION_ACTIVITY-0B1220?style=for-the-badge&logo=activitypub&logoColor=38BDF8" />
+<!-- 06 / CONTRIBUTION STREAK -->
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adityasaputra2008&bg_color=080D19&color=C7D2FE&line=38BDF8&point=22D3EE&area=true&hide_border=true&custom_title=DEVELOPMENT%20TIMELINE" width="100%" />
+<img src="https://img.shields.io/badge/06-CONTRIBUTION_STREAK-080D19?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+
+<br/><br/>
+
+<img width="100%"
+src="https://streak-stats.demolab.com?user=adityasaputra2008&theme=transparent&hide_border=true&background=080D19&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=E0F2FE&sideNums=E0F2FE"/>
 
 </div>
 
 ---
 
-### <img src="https://img.shields.io/badge/07-CONTRIBUTION_SNAKE-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" />
+<!-- 07 / CONTRIBUTION ACTIVITY -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/adityasaputra2008/adityasaputra2008/output/github-contribution-grid-snake-dark.svg" width="100%" alt="DitzDev GitHub Contribution Snake" />
+<img src="https://img.shields.io/badge/07-CONTRIBUTION_ACTIVITY-080D19?style=for-the-badge&logo=activitypub&logoColor=38BDF8"/>
+
+<br/><br/>
+
+<img width="100%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=adityasaputra2008&bg_color=080D19&color=C7D2FE&line=38BDF8&point=22D3EE&area=true&hide_border=true&custom_title=DITZDEV%20DEVELOPMENT%20ACTIVITY"/>
 
 </div>
 
 ---
 
-### <img src="https://img.shields.io/badge/08-CONNECT_WITH_ME-0B1220?style=for-the-badge&logo=linktree&logoColor=38BDF8" />
+<!-- 08 / CONTRIBUTION SNAKE -->
 
 <div align="center">
 
-<a href="https://github.com/adityasaputra2008">
-<img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" />
-</a>
+<img src="https://img.shields.io/badge/08-GITHUB_CONTRIBUTION_SNAKE-080D19?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 
-</div>
+<br/><br/>
+
+<img width="100%"
+src="https://raw.githubusercontent.com/adityasaputra2008/adityasaputra2008/output/github-contribution-grid-snake-dark.svg"
+alt="DitzDev GitHub Contribution Snake"/>
 
 <br/>
 
+<sub>CONTRIBUTIONS • CONSISTENCY • CONTINUOUS GROWTH</sub>
+
+</div>
+
+---
+
+<!-- 09 / CONNECT -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0B1730,100:020617&height=120&section=footer" width="100%" />
+<img src="https://img.shields.io/badge/09-CONNECT_WITH_ME-080D19?style=for-the-badge&logo=linktree&logoColor=38BDF8"/>
 
-**LEARN WITH PURPOSE. BUILD WITH PRECISION.**
+<br/><br/>
 
-<sub>DITZDEV // DESIGNED & DEVELOPED BY ADITYA SAPUTRA</sub>
+<a href="https://github.com/adityasaputra2008">
+<img src="https://img.shields.io/badge/GITHUB-ADITYASAPUTRA2008-080D19?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
 
-<sub>© 2026 — ALL RIGHTS RESERVED</sub>
+<br/><br/>
+
+*Open to learning, collaboration, and new opportunities.*
+
+</div>
+
+---
+
+<!-- 10 / FOOTER -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0B1730,100:020617&height=3&section=footer" width="100%"/>
+
+<br/>
+
+### `THANK YOU FOR VISITING`
+
+**Ideas into interfaces.  
+Code into experiences.**
+
+<br/>
+
+<img src="https://img.shields.io/badge/IDENTITY-DITZDEV-080D19?style=flat-square&labelColor=080D19&color=0E7490"/>
+<img src="https://img.shields.io/badge/CREATOR-ADITYA_SAPUTRA-080D19?style=flat-square&labelColor=080D19&color=1D4ED8"/>
+
+<br/><br/>
+
+<sub>LEARN WITH PURPOSE. BUILD WITH PRECISION.</sub>
+
+<br/>
+
+<sub>© 2026 DITZDEV — DESIGNED & DEVELOPED BY ADITYA SAPUTRA.</sub>
 
 </div>
