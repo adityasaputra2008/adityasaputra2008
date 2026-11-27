@@ -1,8 +1,7 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0B1730,70:0C4A6E,100:0284C7&height=260&section=header&text=DITZDEV&fontSize=90&fontColor=E0F2FE&fontAlignY=38&desc=WEB%20DEVELOPER%20%2F%20UI%20DESIGNER&descSize=18&descColor=7DD3FC&descAlignY=58&animation=fadeIn" width="100%" />
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=INITIALIZING+DITZDEV+PROFILE...;WEB+DEVELOPMENT+%7C+UI+DESIGN;BUILDING+IDEAS+INTO+DIGITAL+EXPERIENCES;LEARN.+BUILD.+CREATE.+EVOLVE." />
+<img src="./ditzdev-banner-final.gif" width="100%" alt="DitzDev Animated Profile Banner" />
 
 <br/>
 
@@ -19,6 +18,8 @@
 ### `SYSTEM PROFILE // ADITYA SAPUTRA`
 
 **Turning concepts into functional digital experiences.**
+
+`WEB DEVELOPER` • `UI DESIGNER` • `CREATIVE BUILDER`
 
 </div>
 
@@ -56,15 +57,21 @@ PHILOSOPHY:
 
 **[ FRONTEND DEVELOPMENT ]**
 
+<p>
 <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" />
+</p>
 
 **[ BACKEND & DATABASE ]**
 
+<p>
 <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark" />
+</p>
 
 **[ DEVELOPMENT ENVIRONMENT ]**
 
+<p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+</p>
 
 ---
 
@@ -135,11 +142,11 @@ Continuously exploring, experimenting, and building new digital experiences.
 
 <img src="https://github-readme-stats.vercel.app/api?username=adityasaputra2008&show_icons=true&hide_border=true&bg_color=080D19&title_color=38BDF8&icon_color=22D3EE&text_color=C7D2FE&rank_icon=github" width="100%" />
 
-<br/>
+<br/><br/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityasaputra2008&layout=compact&hide_border=true&bg_color=080D19&title_color=38BDF8&text_color=C7D2FE" width="100%" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=adityasaputra2008&hide_border=true&background=080D19&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=E0F2FE&sideNums=E0F2FE" width="100%" />
 
